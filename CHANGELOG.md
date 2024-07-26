@@ -8,3 +8,4 @@
 - 2024-07-21: add whitelist merkle verification
 - 2024-07-24: bump dependency versions
 - 2024-07-25: add .env.example
+- 2024-07-26: add opensea metadata fields
