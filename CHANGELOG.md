@@ -9,3 +9,4 @@
 - 2024-07-24: bump dependency versions
 - 2024-07-25: add .env.example
 - 2024-07-26: add opensea metadata fields
+- 2024-07-26: wire up wallet connect
