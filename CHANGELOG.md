@@ -10,3 +10,4 @@
 - 2024-07-25: add .env.example
 - 2024-07-26: add opensea metadata fields
 - 2024-07-26: wire up wallet connect
+- 2024-07-28: wire up wallet connect
